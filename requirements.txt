@@ -1,5 +1,5 @@
 streamlit
 scikit-learn
-imbalanced=learn
+imbalanced-learn
 pandas
 plotly
