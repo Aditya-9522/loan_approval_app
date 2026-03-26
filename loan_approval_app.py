@@ -15,7 +15,7 @@ st.markdown("Enter your details to check if you qualify for a personal loan.")
 # Load and preprocess data (same as notebook)
 @st.cache_data
 def load_and_preprocess_data():
-    csv_path = r"c:/Users/adity/Desktop/Tekworks/Week-10/Day-20/UniversalBank.csv"
+    csv_path = "UniversalBank.csv"
     df = pd.read_csv(csv_path)
     
     # Drop unnecessary columns
